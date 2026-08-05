@@ -17,6 +17,9 @@
 
 
 Soy **Luciana Ramírez**, analista programadora y entusiasta del desarrollo de software desde Misiones, Argentina. Lidero **Luciana Ramirez Systems**, enfocándome en el desarrollo de soluciones de automatización con **n8n**, interfaces de escritorio eficientes en Python y arquitecturas de bases de datos robustas. 
+<div align="center" style="margin-top: 30px;">
+  <img src="./logo.jpg" width="400px" alt="LR Systems Logo" style="border-radius: 10px;">
+</div>
 
 *   🧠 **Enfoque técnico:** Lógica limpia, despliegues locales (Docker/Ollama) y optimización de flujos de trabajo.
 *   🔮 **Filosofía:** Autonomía digital, privacidad y sistemas robustos sin fricciones en la nube.
