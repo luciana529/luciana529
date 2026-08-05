@@ -10,8 +10,7 @@
 [![Portfolio](https://img.shields.io/badge/Brand-LR%20Systems-7c3aed?style=for-the-badge&logo=codeforces&logoColor=white)](https://github.com/luciana529)
 [![Tech Stack](https://img.shields.io/badge/Stack-Python%20|%20n8n%20|%20PHP-1f2937?style=for-the-badge&logo=python&logoColor=yellow)](https://github.com/luciana529)
 
-> *"Automatizando procesos, estructurando datos y construyendo sistemas locales con precisión quirúrgica y estética Darkpunk."*
-
+*"Automatización de procesos, desarrollo de software y gestión de datos desde Misiones, Argentina."*
 
 ---
 ## 🚀 Sobre mi
